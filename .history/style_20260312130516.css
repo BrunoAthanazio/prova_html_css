@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Paytone+One&display=swap');
+
+:root {
+    --main-color: #FFFFFF;
+    --secondary-color: #583EBC;
+    --tertiary-color: #F8F7AB;
+    --background-card-color: #F7F7F7;
+    --text-color-dark: #333333;
+    --text-color-grey: rgba(51, 51, 51, 50.16%);
+    --text-color-transparent: rgba(255, 255, 255, 50.3%);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container{
+    max-width: 92%;
+    margin: auto;
+}
+
+header{
+    background-color: var(--secondary-color);
+    border-end-end-radius: 3rem;
+    border-end-start-radius: 3rem;
+    overflow: hidden;
+}
+
+#header-content{
+    padding-top: 0.75rem;
+}
+
+.logo{
+    font-family: "Paytone One";
+    font-size: 2.5rem;
+    color: var(--main-color);
+    font-weight: 400;
+}
+
+#menu-bar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--main-color);
+}
+
+#menu-icons i{
+    border: var(--text-color-transparent) solid 1px;
+    padding: 1rem;
+    border-radius: 5rem;
+}
+
+.text{
+    color: var(--main-color);
+    padding-top: 2.5rem;
+}
+
+.pre-title h3{
+    margin-bottom: 1rem;
+    font-family: "Montserrat";
+    font-size: 1.5rem;
+    font-weight: 300;
+}
+
+.title h2{
+    font-family: "Paytone One";
+    font-size: 3.5rem;
+    font-weight: 400;
+    line-height: 4rem;
+}
+
+.description p{
+    font-family: "Montserrat";
+    font-weight: 400;
+    line-height: 2rem;
+    font-size: 1.125rem;
+    margin-bottom: 2rem;
+    line
+}
+
+#header-text h2{
+    margin-bottom: 2rem;
+}
+
+#about-btn{
+    background-color: var(--tertiary-color);
+    color: var(--text-color-dark);
+    font-family: "Montserrat";
+    padding: 0.688rem 3.656rem 0.688rem 3.656rem;
+    font-weight: 700;
+    border-radius: 0.75rem;
+}
+
+#download-btn{
+    color: var(--main-color);
+    font-family: "Montserrat";
+    padding: 0.688rem 1.719rem 0.688rem 1.719rem;
+    font-weight: 700;
+    border-radius: 0.75rem;
+    border: rgba(255, 255, 255, 29.51%) solid 1px;
+}
+
+#header-img {
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+}
+
+#solutions-text{
+    color: var(--text-color-dark);
+}

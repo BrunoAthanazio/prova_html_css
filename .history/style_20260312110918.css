@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Paytone+One&display=swap');
+
+:root {
+    --main-color: #FFFFFF;
+    --secondary-color: #583EBC;
+    --background-card-color: #F7F7F7;
+    --text-color-dark: #333333;
+    --text-color-grey: rgba(51, 51, 51, 50.16%);
+    --text-color-transparent: rgba(255, 255, 255, 50.3%);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container{
+    max-width: 90%;
+    margin: auto;
+}
+
+.logo{
+    font-family: ;
+}
+
+#menu-bar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 1rem;
+}
