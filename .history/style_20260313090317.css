@@ -1,0 +1,589 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Paytone+One&display=swap');
+
+:root {
+    --main-color: #FFFFFF;
+    --secondary-color: #583EBC;
+    --tertiary-color: #F8F7AB;
+    --background-card-color: #F7F7F7;
+    --text-color-dark: #333333;
+    --text-color-grey: rgba(51, 51, 51, 50.16%);
+    --text-color-transparent: rgba(255, 255, 255, 50.3%);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container{
+    max-width: 92%;
+    margin: auto;
+}
+
+header{
+    background-color: var(--secondary-color);
+    border-end-end-radius: 3rem;
+    border-end-start-radius: 3rem;
+    overflow: hidden;
+}
+
+#header-content{
+    padding-top: 0.75rem;
+}
+
+.logo{
+    font-family: "Paytone One";
+    font-size: 2.5rem;
+    color: var(--main-color);
+    font-weight: 400;
+}
+
+#menu-bar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--main-color);
+}
+
+#menu-icons i{
+    border: var(--text-color-transparent) solid 1px;
+    padding: 1rem;
+    border-radius: 5rem;
+}
+
+.text{
+    color: var(--main-color);
+}
+
+.pre-title h3{
+    margin-bottom: 1rem;
+    font-family: "Montserrat";
+    font-size: 1.5rem;
+    font-weight: 300;
+}
+
+.title h2{
+    font-family: "Paytone One";
+    font-size: 2.5rem;
+    font-weight: 400;
+    line-height: 3rem;
+    margin-bottom: 1.5rem;
+}
+
+.description p{
+    font-family: "Montserrat";
+    font-weight: 400;
+    line-height: 2rem;
+    font-size: 1.125rem;
+    margin-bottom: 2rem;
+}
+
+#header-text h2{
+    margin-bottom: 2rem;
+    font-size: 3.5rem;
+    line-height: 4rem;
+}
+
+#header-text h3{
+    padding-top: 2.5rem;
+}
+
+#about-btn{
+    background-color: var(--tertiary-color);
+    color: var(--text-color-dark);
+    font-family: "Montserrat";
+    padding: 0.688rem 3.656rem 0.688rem 3.656rem;
+    font-weight: 700;
+    border-radius: 0.75rem;
+}
+
+#download-btn{
+    color: var(--main-color);
+    font-family: "Montserrat";
+    padding: 0.688rem 1.719rem 0.688rem 1.719rem;
+    font-weight: 700;
+    border-radius: 0.75rem;
+    border: rgba(255, 255, 255, 29.51%) solid 1px;
+}
+
+#header-img {
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+}
+
+#solutions-text{
+    color: var(--text-color-dark);
+}
+
+#main-content{
+    margin-top: 4.5rem;
+}
+
+.cards{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.card{
+    background-color: var(--background-card-color);
+    border-radius: 1rem;
+    padding-bottom: 3rem;
+}
+
+.card-icon{
+    padding: 3rem;
+}
+
+.card-text{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 2.5rem;
+    padding-left: 3rem;
+    padding-right: 1.5rem;
+}
+
+.card-text h2{
+    font-family: "Paytone One";
+    font-size: 2.5rem;
+    font-weight: 400;
+    color: var(--text-color-dark);
+}
+
+.card-text p{
+    font-family: "Montserrat";
+    font-weight: 300;
+    font-size: 1.125rem;
+    line-height: 2rem;
+    color: var(--text-color-grey);
+}
+
+#portfolio{
+    margin-top: 4rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#portfolio-title{
+    color: var(--text-color-dark);
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+}
+
+#portfolio-title h3{
+    font-family: "Montserrat";
+    font-size: 1.5rem;
+    font-weight: 300;
+}
+
+#portfolio-title h2{
+    font-family: "Paytone One";
+    font-size: 2.5rem;
+    font-weight: 400;
+}
+
+#featured-works-tabs{
+    display: flex;
+    margin-top: 1.5rem;
+}
+
+#branding-tab, #ilustration-tab, #icons-tab{
+    display: none;
+}
+
+#featured-works-tabs {
+    background-color: var(--background-card-color);
+    border-start-start-radius: 1rem;
+    border-start-end-radius: 1rem;
+    padding-top: 1.5rem;
+    width: 100%;
+    justify-content: space-around;
+}
+
+.tab{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tab p{
+    color: var(--text-color-dark);
+    font-family: "Montserrat";
+    font-size: 1.125rem;
+    font-weight: 400;
+}
+
+#all-works-tab{
+    gap: 1rem;
+}
+
+.works{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1rem;
+    margin-bottom: 3.75rem;
+}
+
+.work-card{
+    display: flex;
+    align-items: end;
+    width: 21.625rem;
+    height: 23rem;
+    border-radius: 1rem;
+}
+
+.work-card-text{
+    padding-left: 1.875rem;
+    padding-bottom: 2.625rem;
+}
+
+.work-card-text p{
+    font-family: "Montserrat";
+    font-size: 1.125rem;
+    font-weight: 300;
+    color: var(--text-color-transparent);
+}
+
+.work-card-text h3{
+    font-family: "Paytone One";
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: var(--main-color);
+}
+
+#work-card1{
+    background-image: url(/images/phone-up.png);
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-color: #BF4D38;
+}
+
+#work-card2{
+    background-image: url(/images/phone-down.png);
+    background-repeat: no-repeat;
+    background-position: right bottom;
+    background-color: #3B97BA;
+}
+
+#work-card3{
+    background-image: url(/images/computer-img.png);
+    background-repeat: no-repeat;
+    background-position: center right;
+    background-color: #D3C733;
+}
+
+#all-works-btn{
+    display: flex;
+    justify-content: center;
+}
+
+#all-works-btn a{
+    font-family: "Montserrat";
+    font-weight: 700;
+    color: #744FF9;
+    border: #D4C8FE solid 2px;
+    border-radius: 0.75rem;
+    padding: 0.688rem 2.844rem 0.688rem 2.844rem;
+}
+
+#testimonials{
+    margin-top: 4.5rem;
+    margin-bottom: 5rem;
+}
+
+#testimonial-title{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    text-align: center;
+    margin-bottom: 3.5rem;
+}
+
+#testimonial-title h3{
+    font-family: "Montserrat";
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: var(--text-color-dark);
+}
+
+#testimonial-title h2{
+    font-family: "Paytone One";
+    font-size: 2.5rem;
+    font-weight: 400;
+    color: var(--text-color-dark);
+    width: 13.875rem;
+}
+
+#testimonials-cards{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.testimonial{
+    background-color: var(--background-card-color);
+    border-radius: 1rem;
+    padding: 3rem 1.875rem 3rem 3rem;
+}
+
+.testimonial-icon{
+    margin-bottom: 2.625rem;
+}
+
+.testimonial-text p{
+    font-family: "Montserrat";
+    font-size: 1.125rem;
+    font-weight: 300;
+    line-height: 2rem;
+    color: var(--text-color-grey);
+    margin-bottom: 2rem;
+}
+
+.testimonial-profile{
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.profile-text{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.profile-text h3{
+    font-family: "Paytone One";
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: var(--text-color-dark);
+}
+
+.profile-text p{
+    font-family: "Montserrat";
+    font-size: 0.875rem;
+    font-weight: 300;
+    color: var(--text-color-grey);
+}
+
+#stories{
+    background-color: var(--secondary-color);
+    border-start-end-radius: 3rem;
+    border-start-start-radius: 3rem;
+    padding-top: 4.5rem;
+    padding-bottom: 5rem;
+}
+
+#stories-cards{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.storie-card{
+    background-color: var(--background-card-color);
+    border-radius: 1rem;
+}
+
+.storie-card-img{
+    padding: 1rem 1rem 1.25rem 1rem;
+}
+
+.storie-card-img img{
+    border-radius: 1rem;
+}
+
+.storie-text{
+    padding: 0 1.5rem 2.375rem 3rem;
+}
+
+.storie-title h2{
+    font-family: "Paytone One";
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: var(--text-color-dark);
+    margin-bottom: 1.25rem;
+}
+
+.storie-description p{
+    font-family: "Montserrat";
+    font-size: 1.125rem;
+    font-weight: 300;
+    color: var(--text-color-grey);
+    margin-bottom: 1rem;
+}
+
+.storie-date{
+    font-family: "Montserrat";
+    font-size: 1.125rem;
+    font-weight: 400;
+    color: var(--text-color-dark);
+}
+
+#contacts-section{
+    border-start-end-radius: 3rem;
+    border-start-start-radius: 3rem;
+    background-color: var(--text-color-dark);
+}
+
+#contacts{
+    background-color: var(--secondary-color);
+    border-end-end-radius: 3rem;
+    border-end-start-radius: 3rem;
+    padding-bottom: 6.188rem;
+}
+
+#contacts-content h3{
+    color: var(--text-color-dark);
+}
+
+#contacts-content h2{
+    color: var(--text-color-dark);
+}
+
+#contacts-content p{
+    color: var(--text-color-dark);
+}
+
+#contact-card{
+    background-color: var(--background-card-color);
+    border-radius: 3rem;
+    padding: 4.5rem 1.875rem 5rem 1.875rem;
+}
+
+#collaboration-form{
+    display: flex;
+    flex-direction: column;
+    background-color: var(--main-color);
+    padding: 2.25rem 2.125rem 4rem 2.125rem;
+    border-radius: 1rem;
+    box-shadow: 20px 20px 40px rgba(0, 0, 0, 10%);
+}
+
+#collaboration-form h3{
+    font-family: "Paytone One";
+    font-size: 1.5rem;
+    font-weight: 400;
+    line-height: 2rem;
+    color: var(--text-color-dark);
+    margin-bottom: 1.625rem;
+}
+
+#form{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.input{
+    font-family: "Montserrat";
+    font-size: 1.125rem;
+    font-weight: 300;
+    color: var(--text-color-grey);
+    line-height: 2rem;
+    padding: 0.5rem 1rem 0.5rem 1rem;
+    border-radius: 0.75rem;
+    border: #DADADA solid 1px;
+}
+
+#subject{
+    background-image: url(/icons/dropdown-icon.png);
+    background-position: right 1rem center;
+    background-repeat: no-repeat;
+    background-size: 10px;
+    padding-right: 1rem;
+}
+
+#submit{
+    height: 3rem;
+    font-family: "Montserrat";
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--main-color);
+    background-color: #744FF9;
+    border-radius: 0.75rem;
+    border: none;
+}
+
+#social-media{
+    display: flex;
+    flex-direction: column;
+    gap: 3.375rem;
+    margin-top: 4.5rem;
+}
+
+#social-media-text{
+    display: flex;
+    flex-direction: column;
+    gap: 1.125rem;
+}
+
+#social-media-text h2{
+    font-family: "Paytone One";
+    font-size: 2.5rem;
+    font-weight: 400;
+    color: var(--main-color);
+}
+
+#social-media-text p{
+    font-family: "Montserrat";
+    font-size: 1.125rem;
+    font-weight: 300;
+    color: var(--text-color-transparent);
+}
+
+#social-media-links{
+    display: flex;
+    justify-content: space-between;
+}
+
+footer{
+    background-color: var(--text-color-dark);
+}
+
+#footer-content{
+    padding-top: 4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+    padding-bottom: 4.5rem;
+}
+
+#footer-logo{
+    display: flex;
+    flex-direction: column;
+    gap: 1.625rem;
+}
+
+#footer-logo p{
+    font-family: "Montserrat";
+    max-width: 75%;
+    font-size: 1.125rem;
+    font-weight: 300;
+    line-height: 2rem;
+    color: var(--text-color-transparent);
+}
+
+#footer-links{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+#footer-links a{
+    font-family: "Montserrat";
+    font-size: 1.125rem;
+    font-weight: 400;
+    line-height: 2rem;
+    color: var(--main-color);
+}
